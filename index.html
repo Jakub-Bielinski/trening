@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Mój plan treningowy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Trening"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1d0912" media="(prefers-color-scheme:dark)"><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(fonts/barlow-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d0912);--ink:light-dark(#35091c,#ffeaf0);--soft:light-dark(#7a4a5c,#d3a3b4);
+--line:light-dark(#f1d5de,#472031);--pri:light-dark(#c4124f,#e0306b);--stage:light-dark(#ffc9d6,#5a1430);--floor:light-dark(#f5a3b8,#3f0c20);
+--tint:light-dark(#ffeaf0,#32101f);--hot:#ffc21a;
+--skin:#f0b58f;--skin2:#cf8f6b;--leg:light-dark(#5c1233,#b56a93);--leg2:light-dark(#3f0a22,#8a4a6e);--top:#e02a63;--hair:#4a2413;--shoe:#fff;--iron:light-dark(#4a3a42,#2b161f);--steel:light-dark(#8d7480,#a98794);--pad:light-dark(#2f2229,#12060b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}button{user-select:none;-webkit-user-select:none}
+#app{padding-top:env(safe-area-inset-top,0px);max-width:600px;min-height:100%;margin:auto;display:flex;flex-direction:column}
+main{flex:1;padding:22px 18px 28px}
+h1,h2,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:40px}h2{font-size:27px}
+p{margin:0}.soft{color:var(--soft)}
+button{font:600 17px/1.2 Barlow,system-ui,sans-serif;color:inherit;background:none;border:0;min-height:48px;padding:10px 16px;border-radius:12px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.go{background:var(--pri);color:#fff;font-size:19px;min-height:58px;flex:1}
+.alt{background:var(--tint);color:var(--ink)}
+svg{display:block}
+.card{display:grid;grid-template-columns:42% 1fr;width:100%;padding:0;margin-top:14px;text-align:left;background:var(--stage);border-radius:18px;overflow:hidden;align-items:center;position:relative}
+.card svg{width:100%;aspect-ratio:1.1;overflow:visible}
+.card>span{padding:16px 46px 16px 14px;position:relative;z-index:1}
+.card h2{margin-bottom:5px}.card small{display:block;font-size:15px;font-weight:500;line-height:1.35}
+.tick{position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;border:2.5px solid var(--ink);display:grid;place-items:center;opacity:.55}
+.on .tick{background:var(--ink);opacity:1}.tick svg{width:18px;height:18px;aspect-ratio:auto;stroke:var(--stage);fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;visibility:hidden}.on .tick svg{visibility:visible}
+nav{position:sticky;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--line);padding:6px 18px calc(6px + env(safe-area-inset-bottom,0px));gap:8px;z-index:3}
+nav button{flex:1}nav [aria-current]{background:var(--tint);color:light-dark(#a80d42,#ff8fb2)}
+.bar{display:flex;gap:10px;align-items:center}
+.back{padding:0;width:48px;flex:none;display:grid;place-items:center}.back svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+details{margin-top:24px;border-top:1px solid var(--line)}summary{padding:14px 0;font-weight:600;cursor:pointer}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 12px;color:var(--soft)}
+.ex{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;width:100%;padding:9px 0;text-align:left;border-bottom:1px solid var(--line);border-radius:0}
+.ex svg{width:76px;height:64px;background:var(--stage);border-radius:10px;overflow:hidden}
+.ex .r{text-align:right;font-weight:500;font-size:15px;color:var(--soft);line-height:1.3}.ex .r b{color:var(--ink);font-weight:600;font-size:17px;display:block}
+.foot{position:sticky;bottom:0;background:var(--bg);padding:10px 18px calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);z-index:3}
+.steps{display:flex;gap:4px;flex:1}.steps i{height:6px;flex:1;border-radius:3px;background:var(--line)}.steps .p{background:var(--pri)}
+.stage{background:var(--stage);position:relative;overflow:hidden}
+.stage>svg{width:100%;height:clamp(220px,40vh,350px);overflow:visible}
+.play{position:absolute;right:10px;bottom:8px;background:var(--bg);width:46px;min-height:46px;padding:0;border-radius:50%;display:grid;place-items:center}.play svg{width:20px;height:20px;fill:currentColor}
+.key{position:absolute;left:18px;top:10px;font-size:14px;font-weight:600;color:light-dark(#35091c,#ffeaf0)}.key::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--hot);margin-right:6px;vertical-align:-1px}
+.nums{display:flex;gap:26px;margin:14px 0 16px;flex-wrap:wrap}.num{font-size:40px;white-space:nowrap}.nums small{display:block;font-size:15px;color:var(--soft)}
+.sets{display:flex;gap:10px}.sets button{flex:1;border:2px solid var(--pri);padding:8px 4px}.sets [aria-pressed=true]{background:var(--pri);color:#fff}
+h3{font-size:17px;font-weight:600;margin:20px 0 6px}
+.mus{display:flex;flex-wrap:wrap;gap:8px}.mus span{padding:5px 12px;border-radius:9px;background:var(--tint);font-size:16px}.mus .m{background:var(--hot);color:#35091c;font-weight:600}
+ol{margin:0;padding-left:22px}li{padding:3px 0}li::marker{color:var(--pri);font-weight:600}
+.mon{display:flex;align-items:center;justify-content:space-between;margin:16px 0 8px}
+.wk{display:grid;grid-template-columns:repeat(7,1fr) 62px;width:100%;padding:7px 4px;align-items:center;text-align:center;border-radius:12px;font-weight:500;font-size:16px;margin-bottom:4px}
+.hd{font-size:14px;color:var(--soft);margin:0}.wk i{font-style:normal;height:36px;width:36px;max-width:100%;margin:auto;display:grid;place-items:center;border-radius:50%}
+.wk .o{opacity:.45}.wk .t{box-shadow:inset 0 0 0 2px var(--ink)}.wk .d{background:var(--pri);color:#fff;font-weight:600;opacity:1}
+.wk b{font-weight:600;font-size:17px;white-space:nowrap}.full{background:var(--hot);color:#35091c}.full .t{box-shadow:inset 0 0 0 2px #35091c}.full .d{background:#a80d42}.now:not(.full){background:var(--tint)}
+.edit{padding:4px 4px 14px;display:grid;gap:8px}.edit button{display:flex;justify-content:space-between;gap:12px;text-align:left;background:var(--tint);width:100%}.edit button[aria-pressed=true]{background:var(--pri);color:#fff}
+#note{font-size:15px;padding:8px 18px;background:var(--tint);text-align:center}#note:empty{display:none}
+.end{text-align:center}.end .stage{border-radius:18px;margin:18px 0}
+@media(prefers-reduced-motion:no-preference){.go:active,.card:active{transform:scale(.985)}}
+</style></head><body>
+<div id="app"></div>
+<script>
+{
+/* ---------- Rysowanie postaci ---------- */
+const rad=a=>a*Math.PI/180, f1=n=>n.toFixed(1), at=(p,a,l)=>[p[0]+Math.cos(rad(a))*l,p[1]+Math.sin(rad(a))*l];
+const unit=(p,q)=>{const x=q[0]-p[0],y=q[1]-p[1],d=Math.hypot(x,y)||1;return[x/d,y/d,d]};
+const mix=(a,b,t)=>b===undefined?a:Array.isArray(a)?a.map((v,i)=>mix(v,b[i],t)):a+(b-a)*t;
+const off=(p,v,k)=>[p[0]+v[0]*k,p[1]+v[1]*k];
+const cap=(p,q,a,b,c)=>{const[x,y]=unit(p,q),n=[-y,x],P=(o,r)=>f1(o[0]+n[0]*r)+' '+f1(o[1]+n[1]*r);return`<path fill="var(--${c})" d="M${P(p,a)}L${P(q,b)}A${b} ${b} 0 0 0 ${P(q,-b)}L${P(p,-a)}A${a} ${a} 0 0 0 ${P(p,a)}Z"/>`};
+const C=(p,r,c)=>`<circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${r}" fill="var(--${c})"/>`;
+const R=(x,y,w,h,r,c)=>`<rect x="${f1(x)}" y="${f1(y)}" width="${w}" height="${h}" rx="${r}" fill="var(--${c})"/>`;
+const L=(p,q,w,c)=>`<path d="M${f1(p[0])} ${f1(p[1])}L${f1(q[0])} ${f1(q[1])}" stroke="var(--${c})" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+const bell=p=>C(p,14,'iron')+C(p,8,'steel')+C(p,4.5,'iron');
+const plate=(p,r)=>C(p,r,'iron')+C(p,r-6,'pad')+C(p,r*.42,'iron')+C(p,5,'steel');
+const TH=62,SH=60,UA=40,FA=38,TO=72;
+/* zgięcie kolana lub łokcia z położenia końca kończyny */
+const ik=(a,b,l1,l2,s)=>{let[x,y,d]=unit(a,b);d=Math.max(Math.min(d,l1+l2-.5),Math.abs(l1-l2)+2);const k=(d*d+l1*l1-l2*l2)/(2*d),h=Math.sqrt(Math.max(0,l1*l1-k*k))*s;return[[a[0]+x*k-y*h,a[1]+y*k+x*h],[a[0]+x*d,a[1]+y*d]]};
+const fk=(a,g,l1,l2)=>{const m=at(a,g[0],l1);return[m,at(m,g[1],l2)]};
+const leg=(h,k,a,fa,far)=>{const c=far?'leg2':'leg',s=[Math.cos(rad(fa+90)),Math.sin(rad(fa+90))],b=off(a,s,5);return cap(at(b,fa,-5),at(b,fa,18),6,4.5,'shoe')+cap(k,a,11.5,6.5,c)+cap(h,k,17,11.5,c)};
+const arm=(s,e,h,far)=>{const c=far?'skin2':'skin';return cap(e,h,6.5,4.8,c)+cap(s,e,8.5,6.5,c)+C(h,6,c)};
+const side=(x,t)=>{
+ const g=k=>x.a[k]===undefined?undefined:mix(x.a[k],x.b[k],t);
+ const hip=g('hip'),td=g('tor'),sh=at(hip,td,TO),fa=g('fa')??0;
+ const[kn,an]=x.a.la?fk(hip,g('la'),TH,SH):ik(hip,g('foot'),TH,SH,-1);
+ const[el,ha]=x.a.arm?fk(sh,g('arm'),UA,FA):ik(sh,g('hand'),UA,FA,1);
+ const h2=off(hip,[1,0],3),[k2,a2]=x.a.foot2?ik(h2,g('foot2'),TH,SH,-1):[off(kn,[1,0],7),off(an,[1,0],7)];
+ const j={hip,sh,kn,an,el,ha,k2,a2},e=x.eq?x.eq(j,t):{};
+ const d=[Math.cos(rad(td)),Math.sin(rad(td))],bk=[d[1],-d[0]],mid=at(hip,td,34),ch=at(hip,td,62);
+ const hd=at(sh,td+(x.hd||0),29),hv=[Math.cos(rad(td+(x.hd||0))),Math.sin(rad(td+(x.hd||0)))],hb=[hv[1],-hv[0]];
+ const o=x.mu,has=k=>o.includes(k),tb=(()=>{const[p,q]=unit(hip,kn);return[-q,p]})(),cb=(()=>{const[p,q]=unit(kn,an);return[-q,p]})(),ab=(()=>{const[p,q]=unit(sh,el);return[-q,p]})();
+ const seg=(p,q,v,k,a,b,r1,r2)=>cap(off(mix(p,q,a),v,k),off(mix(p,q,b),v,k*.7),r1,r2,'hot');
+ let s=(e.b||'')+arm(off(sh,[1,0],5),off(el,[1,0],6),off(ha,[1,0],6),1)+leg(h2,k2,a2,g('fa2')??fa,1)+(e.m||'');
+ s+=cap(sh,hd,6.5,6,'skin2');
+ const ph=off(off(hd,hb,13),hv,6);
+ s+=cap(ph,off(off(ph,hb,14),hv,-20),6,2.5,'hair')+C(off(off(hd,hb,3),hv,2.5),14.5,'hair')+C(off(hd,hb,-3.5),11.8,'skin')+cap(off(off(hd,hv,10),hb,-7),off(off(hd,hv,8),hb,8),3.5,6,'hair');
+ s+=cap(mid,ch,12,15.5,'top')+cap(hip,mid,17,12.5,'leg')+cap(at(hip,td,26),ch,12.4,15.5,'top')+C(off(hip,bk,6),16,'leg');
+ if(has('back'))s+=cap(off(at(hip,td,36),bk,6),off(at(hip,td,60),bk,7.5),5,7.5,'hot');
+ if(has('chest'))s+=cap(off(at(hip,td,52),bk,-8),off(at(hip,td,62),bk,-7),6.5,7,'hot');
+ if(has('abs'))s+=cap(off(at(hip,td,12),bk,-7),off(at(hip,td,42),bk,-6.5),6,5.5,'hot');
+ s+=leg(hip,kn,an,fa);
+ if(has('ham'))s+=seg(hip,kn,tb,7,.32,.88,7,4.5);
+ if(has('quad'))s+=seg(hip,kn,tb,-7,.25,.85,7.5,5);
+ if(has('calf'))s+=seg(kn,an,cb,5,.18,.55,6,4);
+ if(has('glute'))s+=C(off(off(hip,bk,8),d,1),12.5,'hot');
+ s+=(e.n||'')+arm(sh,el,ha);
+ if(has('tri'))s+=seg(sh,el,ab,3.6,.28,.85,4.8,3.4);
+ if(has('bi'))s+=seg(sh,el,ab,-3.6,.3,.85,4.8,3.6);
+ if(has('delt'))s+=C(sh,8.8,'hot');
+ return s+(e.f||'')};
+const mirror=s=>s+`<g transform="matrix(-1 0 0 1 400 0)">${s}</g>`;
+const headF=y=>cap([190,y],[210,y],13,13,'hair')+C([200,y-3],15.5,'hair')+C([200,y+2],12,'skin')+cap([191,y-9],[209,y-9],4,4,'hair');
+const front={
+ raise:t=>{const a=mix(82,4,t),s=[223,84],e=at(s,a,UA),h=at(e,a-6*t,FA);
+  return mirror(cap([218,264],[224,272],7,6,'shoe')+cap([215,206],[218,262],11,6.5,'leg')+cap([211,152],[215,206],16,11,'leg'))+cap([200,84],[200,58],6.5,6,'skin2')+headF(48)+
+  cap([200,150],[200,124],22,17,'leg')+cap([200,126],[200,94],17,21,'top')+cap([184,89],[216,89],11,11,'top')+mirror(cap(e,h,6.5,4.8,'skin')+cap(s,e,9,6.5,'skin')+C(s,10,'hot')+C(at(s,a,9),7.5,'hot')+bell(h)+C(h,5,'skin'))},
+ abd:t=>{const k=[mix(215,254,t),mix(214,211,t)],a=[mix(214,246,t),264],s=[222,122];
+  return R(168,80,64,125,14,'pad')+R(150,206,100,16,8,'pad')+R(192,220,16,56,3,'steel')+R(160,272,80,7,3,'iron')+cap([200,122],[200,96],6.5,6,'skin2')+headF(86)+cap([200,190],[200,162],23,17,'leg')+cap([200,164],[200,132],17,21,'top')+cap([184,127],[216,127],11,11,'top')+
+  mirror(L([242,210],[242,192],5,'steel')+cap([236,158],[242,192],6.5,5,'skin')+cap(s,[236,158],9,6.5,'skin')+C([242,192],6,'skin')+cap(off(a,[0,1],4),off(a,[.3,1],10),7,6,'shoe')+cap(k,a,12.5,7,'leg')+cap([212,194],k,18,14.5,'leg')+cap([225,188],mix([225,192],k,.55),7,6,'hot')+L([230,240],off(k,[1,.5],19),5,'steel')+R(k[0]+13,k[1]-17,10,34,5,'pad'))},
+ fly:t=>{const s=[224,146],a=mix(88,-6,t),e=at(s,a,UA),h=at(e,a+4,FA-4);
+  return mirror(cap([222,264],[228,272],7,6,'shoe')+cap([220,204],[222,262],11.5,6.5,'leg')+cap([212,140],[220,204],17,11.5,'leg'))+cap([187,122],[213,122],16,16,'leg')+cap([200,128],[200,142],24,22,'top')+cap([182,144],[218,144],13,13,'top')+cap([190,134],[210,134],7,7,'hot')+
+  mirror(cap(e,h,6.5,4.8,'skin')+cap(s,e,9,6.5,'skin')+C(s,10,'hot')+bell(h)+C(h,5,'skin'))+headF(162)}};
+const bench=(x,y,w)=>R(x,y,w,13,6,'pad')+R(x+8,y+12,7,276-y-12,2,'steel')+R(x+w-15,y+12,7,276-y-12,2,'steel');
+const seat=()=>L([134,196],[112,116],15,'pad')+R(124,201,72,14,7,'pad')+R(150,214,12,60,2,'steel')+R(112,271,96,7,3,'iron')+L([196,212],[214,212],6,'steel');
+const col=(x,y)=>R(x,y,14,278-y,3,'steel')+R(x-3,150,30,122,4,'iron')+[0,1,2,3,4,5].map(i=>R(x+1,158+i*18,22,3,1,'steel')).join('');
+const A={
+ hip:{t:1,hd:28,mu:['glute','ham'],a:{hip:[190,227],tor:-145,foot:[262,267],hand:[204,205]},b:{hip:[203,190],tor:-178,foot:[262,267],hand:[206,168]},eq:j=>{const p=[j.hip[0]+3,j.hip[1]-23];return{b:plate(p,32)+bench(92,203,58),n:C(p,8,'pad')+C(p,4,'steel')}}},
+ rdl:{t:1,hd:-14,mu:['glute','ham'],a:{hip:[200,147],tor:-88,foot:[200,267],hand:[214,152]},b:{hip:[166,158],tor:-14,foot:[200,267],hand:[228,214]},eq:j=>({f:bell(j.ha)+C(j.ha,5,'skin')})},
+ curlL:{t:1,mu:['ham'],a:{hip:[150,184],tor:-104,la:[2,12],fa:-70,hand:[184,176]},b:{hip:[150,184],tor:-104,la:[2,122],fa:40,hand:[184,176]},eq:j=>{const[p,q]=unit(j.kn,j.an),r=off(j.an,[-q,p],15);return{b:seat()+L([214,206],r,6,'steel'),f:C(r,9,'pad')+C([192,163],8,'pad')+L([192,163],[178,176],4,'steel')}}},
+ ext:{t:1,mu:['quad'],a:{hip:[150,184],tor:-104,la:[2,100],fa:10,hand:[160,196]},b:{hip:[150,184],tor:-104,la:[2,6],fa:-78,hand:[160,196]},eq:j=>{const[p,q]=unit(j.kn,j.an),r=off(j.an,[-q,p],-15);return{b:seat()+L([214,206],r,6,'steel'),f:C(r,9,'pad')}}},
+ kick:{t:1,mu:['glute'],a:{hip:[196,148],tor:-72,la:[82,92],fa:5,foot2:[200,267],fa2:0,hand:[291,112]},b:{hip:[196,148],tor:-66,la:[142,150],fa:62,foot2:[200,267],fa2:0,hand:[291,112]},eq:j=>({b:col(294,40)+L([292,262],j.an,2.5,'iron')+C([294,262],7,'iron'),f:cap(off(j.an,[0,0],0),off(j.kn,[0,0],0),0,0,'pad')+C(j.an,8,'pad')})},
+ calfM:{t:1,mu:['calf'],a:{hip:[200,143],tor:-90,foot:[200,264],fa:-12,hand:[226,84]},b:{hip:[206,129],tor:-90,foot:[206.8,250.6],fa:35,hand:[232,70]},eq:j=>({b:R(110,30,14,248,3,'steel')+plate([117,j.sh[1]+34],24)+L([117,j.sh[1]-8],[j.sh[0]+14,j.sh[1]-12],7,'steel')+R(208,268,36,10,3,'iron'),f:R(j.sh[0]-15,j.sh[1]-15,28,10,5,'pad')+L([j.sh[0]+14,j.sh[1]-14],j.ha,4,'steel')})},
+ calfD:{t:1,mu:['calf'],a:{hip:[200,143],tor:-90,foot:[200,264],fa:-12,hand:[204,146]},b:{hip:[206,129],tor:-90,foot:[206.8,250.6],fa:35,hand:[210,132]},eq:j=>({b:R(208,268,60,10,3,'iron'),f:bell(j.ha)+C(j.ha,5,'skin')})},
+ pull:{t:1,mu:['back','bi'],a:{hip:[165,206],tor:-88,foot:[222,267],hand:[186,60]},b:{hip:[165,206],tor:-101,foot:[222,267],hand:[186,134]},eq:j=>({b:col(300,22)+L([190,24],[312,24],8,'steel')+C([194,28],8,'iron')+L([194,30],j.ha,2.5,'iron')+L([205,181],[304,181],5,'steel')+R(130,222,66,12,6,'pad')+R(156,234,10,42,2,'steel')+R(130,272,170,6,3,'iron'),f:L(off(j.ha,[-30,5],1),off(j.ha,[30,-5],1),5.5,'iron')+C(j.ha,6,'skin')+C([205,181],9,'pad')})},
+ row:{t:1,mu:['back','bi'],a:{hip:[140,222],tor:-78,foot:[246,238],fa:-68,hand:[228,172]},b:{hip:[140,222],tor:-93,foot:[246,238],fa:-68,hand:[170,192]},eq:j=>({b:col(318,60)+R(96,239,150,12,6,'pad')+R(120,251,9,26,2,'steel')+R(218,251,9,26,2,'steel')+L([258,202],[272,262],8,'iron')+L([318,184],j.ha,2.5,'iron')+C([320,184],7,'iron'),f:L(off(j.ha,[3,-9],1),off(j.ha,[3,9],1),5,'iron')+C(j.ha,6,'skin')})},
+ press:{t:1,hd:4,mu:['chest','tri'],a:{hip:[214,200],tor:180,foot:[266,267],hand:[152,164]},b:{hip:[214,200],tor:180,foot:[266,267],hand:[144,124]},eq:j=>({b:bench(92,217,142),f:bell(j.ha)+C(j.ha,5,'skin')})},
+ push:{t:1,mu:['tri'],a:{hip:[176,148],tor:-82,foot:[176,267],arm:[96,-38]},b:{hip:[176,148],tor:-82,foot:[176,267],arm:[96,72]},eq:j=>({b:col(296,26)+L([226,28],[306,28],8,'steel')+C([228,32],8,'iron')+L([228,34],j.ha,2.5,'iron'),f:L(off(j.ha,[-9,5],1),off(j.ha,[9,-5],1),5.5,'iron')+C(j.ha,5.5,'skin')})},
+ bic:{t:1,mu:['bi'],a:{hip:[200,148],tor:-90,foot:[200,267],arm:[92,78]},b:{hip:[200,148],tor:-90,foot:[200,267],arm:[88,-58]},eq:j=>({f:bell(j.ha)+C(j.ha,5,'skin')})},
+ lpress:{t:0,hd:22,mu:['quad','glute'],a:{hip:[146,226],tor:-140,foot:[228,144],fa:-135,hand:[142,216]},b:{hip:[146,226],tor:-140,foot:[196,176],fa:-135,hand:[142,216]},eq:j=>{const p=off(j.an,[.71,-.71],14),v=[-.71,-.71];return{b:L([164,268],[316,116],8,'steel')+L([300,130],[300,276],8,'steel')+L([70,190],[134,246],15,'pad')+R(124,240,54,12,6,'pad')+R(90,271,226,7,3,'iron')+L([104,226],[104,272],8,'steel')+plate(off(p,[.71,-.71],24),25),f:L(off(p,v,34),off(p,v,-26),9,'iron')}}},
+ bulg:{t:1,mu:['quad','glute'],a:{hip:[190,160],tor:-84,foot:[222,267],foot2:[112,211],fa2:172,hand:[199,166]},b:{hip:[180,208],tor:-74,foot:[222,267],foot2:[112,211],fa2:172,hand:[201,215]},eq:j=>({b:bench(66,222,58),f:bell(j.ha)+C(j.ha,5,'skin')})},
+ plank:{t:0,hd:-6,mu:['abs'],a:{hip:[200,224],tor:-6,foot:[80,250],fa:84,arm:[90,6]},b:{hip:[200,220],tor:-4,foot:[80,250],fa:84,arm:[90,6]},eq:()=>({b:R(56,273,300,6,3,'pad')})},
+ raise:{t:1,fr:1},abd:{t:1,fr:1},fly:{t:1,fr:1}};
+const body=(k,t)=>`<rect x="-900" y="278" width="2200" height="400" fill="var(--floor)"/>`+(A[k].fr?front[k](t):side(A[k],t));
+const pic=(k,id)=>`<svg ${id?`id="${id}"`:''} viewBox="50 4 300 288" aria-hidden="true">${body(k,A[k].t)}</svg>`;
+
+/* ---------- Plan ---------- */
+const E=(n,a,s,r,p,m,m2,c)=>({n,a,s,r,p,m,m2,c}), LONG='2–3 min',SHORT='60–90 s';
+const hipC=['Oprzyj dolną krawędź łopatek o ławkę, stopy na szerokość bioder.','Pchaj z pięt i unieś biodra, aż tułów i uda będą w jednej linii.','Zatrzymaj na sekundę i mocno napnij pośladki.','Broda lekko przy klatce, nie wyginaj lędźwi.'];
+const abdC=['Usiądź głęboko, plecy oparte, poduszki po zewnętrznej stronie kolan.','Rozsuwaj kolana, napinając boki pośladków.','Zatrzymaj na sekundę i wracaj powoli, bez uderzania stosem.'];
+const W=[
+ {n:'Pośladki i tył uda',d:'poniedziałek',dd:0,pic:'hip',x:[
+  E('Hip thrust','hip',3,'8–12',LONG,['pośladki'],['tył uda','brzuch'],hipC),
+  E('Rumuński martwy ciąg','rdl',3,'8–10',LONG,['tył uda','pośladki'],['dolne plecy'],['Stań na szerokość bioder, kolana lekko ugięte.','Cofaj biodra i prowadź hantle blisko nóg.','Zejdź, aż poczujesz rozciąganie z tyłu ud, plecy proste.','Wróć, wypychając biodra w przód.']),
+  E('Uginanie nóg siedząc','curlL',3,'10–15',SHORT,['tył uda'],['łydki'],['Ustaw kolana w osi obrotu maszyny, wałek tuż nad piętami.','Zegnij nogi do końca, uda dociśnięte do siedziska.','Prostuj powoli, przez około 2–3 sekundy.']),
+  E('Odwodzenie nóg na maszynie','abd',3,'15–20',SHORT,['pośladek średni'],['pośladek mały'],abdC),
+  E('Kickback na wyciągu','kick',2,'12–15 na nogę',SHORT,['pośladki'],['tył uda'],['Załóż opaskę na kostkę i złap się maszyny.','Odprowadź nogę w tył, napinając pośladek.','Tułów nieruchomo, bez wyginania lędźwi.','Zrób wszystkie powtórzenia, potem zmień nogę.']),
+  E('Łydki na maszynie','calfM',2,'12–15',SHORT,['łydki'],[],['Oprzyj przód stóp na podeście, pięty w powietrzu.','Wejdź jak najwyżej na palce i zatrzymaj na sekundę.','Opuść pięty nisko, do rozciągnięcia łydek.'])]},
+ {n:'Góra ciała',d:'środa',dd:2,pic:'pull',x:[
+  E('Ściąganie drążka do klatki','pull',3,'10–12',LONG,['najszerszy grzbietu'],['biceps','środek pleców'],['Złap drążek nieco szerzej niż barki, uda pod wałkami.','Najpierw ściągnij łopatki w dół, potem prowadź łokcie do żeber.','Dociągnij drążek do górnej części klatki.','Wracaj powoli do pełnego wyprostu rąk.']),
+  E('Wiosłowanie siedząc','row',3,'10–12',LONG,['środek pleców','najszerszy grzbietu'],['biceps','tył barków'],['Usiądź prosto, kolana lekko ugięte.','Przyciągnij uchwyt do pępka, łokcie blisko ciała.','Ściągnij łopatki i zatrzymaj na sekundę.','Nie bujaj tułowiem.']),
+  E('Wyciskanie hantli na klatkę','press',3,'8–12',LONG,['klatka piersiowa'],['triceps','przód barków'],['Połóż się na ławce, stopy stabilnie na podłodze.','Ściągnij łopatki i opuść hantle na wysokość klatki.','Wyciśnij w górę, łokcie około 45° od tułowia.']),
+  E('Unoszenie hantli bokiem','raise',3,'12–15',SHORT,['bok barków'],['górna część pleców'],['Łokcie lekko ugięte, barki z dala od uszu.','Unieś ręce bokiem do wysokości barków.','Opuszczaj powoli, bez zamachu.']),
+  E('Odwrotne rozpiętki','fly',2,'12–15',SHORT,['tył barków'],['środek pleców'],['Pochyl tułów z prostymi plecami, kolana ugięte.','Unieś ręce na boki, łokcie lekko ugięte.','Ściągnij łopatki na górze i wracaj powoli.']),
+  E('Prostowanie ramion na wyciągu','push',2,'12–15',SHORT,['triceps'],[],['Łokcie blisko tułowia, nie ruszaj nimi.','Wyprostuj ręce w dół do końca.','Wracaj powoli, aż przedramiona będą nad poziomem.']),
+  E('Uginanie ramion z hantlami','bic',2,'12–15',SHORT,['biceps'],['przedramiona'],['Stań prosto, łokcie przy tułowiu.','Unieś hantle do barków, bez bujania.','Opuszczaj powoli do pełnego wyprostu.'])]},
+ {n:'Pośladki i przód uda',d:'piątek',dd:4,pic:'bulg',x:[
+  E('Suwnica','lpress',3,'10–12',LONG,['przód uda','pośladki'],['tył uda'],['Stopy na szerokość bioder, plecy i biodra dociśnięte do oparcia.','Opuść platformę, prowadząc kolana w linii palców.','Wypchnij z całej stopy, nie blokuj kolan na górze.']),
+  E('Bułgarskie przysiady','bulg',3,'8–10 na nogę',LONG,['przód uda','pośladki'],['tył uda'],['Oprzyj tylną stopę o ławkę, przednią postaw daleko przed sobą.','Zejdź pionowo w dół, tułów lekko pochylony.','Wstań, pchając z pięty przedniej nogi.','Zrób wszystkie powtórzenia, potem zmień nogę.']),
+  E('Prostowanie nóg na maszynie','ext',3,'12–15',SHORT,['przód uda'],[],['Ustaw kolana w osi obrotu maszyny, wałek nad stopami.','Wyprostuj nogi i zatrzymaj na sekundę.','Opuszczaj powoli, biodra na siedzisku.']),
+  E('Hip thrust lub glute bridge','hip',3,'10–12',LONG,['pośladki'],['tył uda','brzuch'],[...hipC,'Glute bridge: ten sam ruch, ale z plecami na podłodze.']),
+  E('Odwodzenie nóg na maszynie','abd',2,'15–20',SHORT,['pośladek średni'],['pośladek mały'],abdC),
+  E('Wspięcia na palce','calfD',2,'12–15',SHORT,['łydki'],[],['Stań przodem stóp na podwyższeniu, pięty w powietrzu.','Wejdź wysoko na palce i zatrzymaj na sekundę.','Opuść pięty powoli, poniżej podestu.']),
+  E('Plank','plank',2,'30–45 s','45–60 s',['brzuch'],['pośladki','barki'],['Łokcie dokładnie pod barkami.','Ciało w jednej linii od głowy do pięt.','Napnij brzuch i pośladki, oddychaj spokojnie.'])]}];
+
+/* ---------- Daty ---------- */
+const p2=n=>String(n).padStart(2,'0'), iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n), monday=d=>add(d,-((d.getDay()+6)%7));
+const parse=s=>{const[a,b,c]=s.split('-');return new Date(+a,b-1,+c)}, thisWk=()=>iso(monday(new Date()));
+const G=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const M=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
+const range=k=>{const a=parse(k),b=add(a,6);return a.getMonth()===b.getMonth()?`${a.getDate()}–${b.getDate()} ${G[b.getMonth()]}`:`${a.getDate()} ${G[a.getMonth()]} – ${b.getDate()} ${G[b.getMonth()]}`};
+
+/* ---------- Zapis: baza + kopia na urządzeniu ---------- */
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let base=load('trening.log',{}), pend=load('trening.pend',{}), run=load('trening.run',null), colRef=null, note='', busy=false;
+const okId=/^\d{4}-\d\d-\d\d_[0-2]$/, okDay=/^\d{4}-\d\d-\d\d$/;
+const log=()=>{const o={...base};for(const k in pend)pend[k]?o[k]=pend[k]:delete o[k];return o};
+const isDone=(wk,w)=>!!log()[wk+'_'+w], count=wk=>[0,1,2].filter(w=>isDone(wk,w)).length;
+const flush=async()=>{if(!colRef||busy)return;busy=true;try{for(const k of Object.keys(pend)){const v=pend[k];if(v)await colRef.doc(k).set({date:v});else await colRef.doc(k).delete();v?base[k]=v:delete base[k];if(pend[k]===v)delete pend[k];store('trening.pend',pend);store('trening.log',base)}note=''}catch{note='Zapisano tylko na tym urządzeniu. Spróbuję ponownie przy następnym otwarciu.'}busy=false;showNote();if(!note&&Object.keys(pend).length)flush()};
+const setDone=(wk,w,on)=>{const k=wk+'_'+w,now=thisWk();pend[k]=on?(wk===now?iso(new Date()):iso(add(parse(wk),W[w].dd))):null;store('trening.pend',pend);flush()};
+const saveRun=()=>store('trening.run',run);
+
+/* ---------- Widoki ---------- */
+const app=document.getElementById('app');
+const IC={back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',ok:'<svg viewBox="0 0 24 24"><path d="M5 13l5 5L19 7"/></svg>'};
+const pause='<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',playI='<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';
+let month=new Date(new Date().getFullYear(),new Date().getMonth(),1), open=null, playing=!matchMedia('(prefers-reduced-motion:reduce)').matches, t0=0, lastView='';
+const route=()=>{const h=location.hash.slice(1),m=h.match(/^(trening|cwiczenia)-([123])$/);return m?{v:m[1],w:m[2]-1}:{v:h==='kalendarz'?h:'menu'}};
+const go=h=>{if(location.hash.slice(1)===h)render();else location.hash=h};
+const active=w=>run&&run.wk===thisWk()&&run.w===w&&run.i<W[w].x.length;
+const nav=c=>`<nav aria-label="Menu"><button data-a="go" data-v="menu" ${c?'':'aria-current="page"'}>Treningi</button><button data-a="go" data-v="kalendarz" ${c?'aria-current="page"':''}>Kalendarz</button></nav>`;
+const V={
+ menu(){const wk=thisWk(),n=count(wk);return`<main><h1>Treningi</h1><p class="soft">Tydzień ${range(wk)}: ${n===3?'wszystkie zrobione':`zrobione ${n} z 3`}</p>`+
+  W.map((w,i)=>`<button class="card ${isDone(wk,i)?'on':''}" data-a="go" data-v="trening-${i+1}">${pic(w.pic)}<span><h2>${w.n}</h2><small>Trening ${i+1}, ${w.d}</small><small>${active(i)?'W trakcie':isDone(wk,i)?'Zrobiony w tym tygodniu':w.x.length+' ćwiczeń'}</small></span><span class="tick" style="padding:0;position:absolute">${IC.ok}</span></button>`).join('')+
+  `<details><summary>Zasady planu</summary><dl><dt>Rozgrzewka</dt><dd>5–8 minut i serie wprowadzające przed pierwszym ciężkim ćwiczeniem.</dd><dt>Intensywność</dt><dd>Kończ serię z zapasem około dwóch poprawnych powtórzeń. Nie trzeba ćwiczyć do upadku mięśniowego.</dd><dt>Progresja</dt><dd>Gdy zrobisz górny zakres powtórzeń we wszystkich seriach, dołóż ciężaru i znów buduj liczbę powtórzeń.</dd><dt>Cardio</dt><dd>Dwa razy w tygodniu po 20–30 minut, bieżnia pod górkę w umiarkowanym tempie.</dd><dt>Regeneracja</dt><dd>Minimum jeden dzień przerwy między treningami.</dd><dt>Jedzenie</dt><dd>Zadbaj o białko i kalorie. Przy lekkiej redukcji unikaj dużego deficytu.</dd><dt>Efekty</dt><dd>Oceń po 8–12 tygodniach. Nie zmieniaj ćwiczeń co tydzień.</dd></dl></details></main>`+nav(0)},
+ trening({w}){const x=W[w],d=isDone(thisWk(),w),ac=active(w);return`<main><div class="bar" style="margin:-10px 0 8px -12px"><button class="back" data-a="go" data-v="menu" aria-label="Wróć do menu">${IC.back}</button><span class="soft">Trening ${w+1}, ${x.d}</span></div><h1>${x.n}</h1><p class="soft" style="margin-bottom:12px">${d?'Zrobiony w tym tygodniu':x.x.length+' ćwiczeń, '+x.x.reduce((a,e)=>a+e.s,0)+' serii'}</p>`+
+  x.x.map((e,i)=>`<button class="ex" data-a="jump" data-v="${i}">${pic(e.a)}<span>${e.n}</span><span class="r"><b>${e.s} serie</b>${e.r}</span></button>`).join('')+
+  `<button class="alt" style="width:100%;margin-top:18px" data-a="toggle" data-v="${w}">${d?'Cofnij odhaczenie':'Odhacz bez prowadzenia'}</button></main><div class="foot"><button class="go" data-a="start">${ac?'Wznów trening':d?'Powtórz trening':'Rozpocznij trening'}</button>${ac?'<button class="alt" data-a="restart">Od nowa</button>':''}</div>`},
+ cwiczenia({w}){const x=W[w].x;if(!run||run.w!==w)run={wk:thisWk(),w,i:0,s:{}};const i=run.i;
+  if(i>=x.length){const n=count(thisWk());return`<main class="end"><h1>Trening zrobiony</h1><div class="stage">${pic(W[w].pic,'anim')}</div><h2>${n===3?'Cały tydzień odhaczony':`${n} z 3 w tym tygodniu`}</h2><p class="soft" style="margin-top:8px">${W[w].n}. ${n===3?'Nowy tydzień zaczyna się w poniedziałek.':'Zrób co najmniej dzień przerwy przed następnym.'}</p></main><div class="foot"><button class="alt" data-a="go" data-v="kalendarz">Kalendarz</button><button class="go" data-a="go" data-v="menu">Gotowe</button></div>`}
+  const e=x[i],s=run.s[i]||[];return`<div class="bar" style="padding:6px 18px 6px 6px"><button class="back" data-a="go" data-v="trening-${w+1}" aria-label="Zamknij trening">${IC.x}</button><div class="steps" aria-hidden="true">${x.map((_,k)=>`<i class="${k<=i?'p':''}"></i>`).join('')}</div><span class="soft">${i+1} z ${x.length}</span></div>
+  <div class="stage" role="img" aria-label="Animacja ćwiczenia: ${e.n}">${pic(e.a,'anim')}<span class="key">pracujące mięśnie</span><button class="play" data-a="play" aria-label="${playing?'Zatrzymaj':'Odtwórz'} animację">${playing?pause:playI}</button></div>
+  <main style="padding-top:18px"><h1 style="font-size:36px">${e.n}</h1><div class="nums"><div><span class="num">${e.r.replace(' na nogę','')}</span><small>${e.a==='plank'?'czas':e.r.includes('nogę')?'powtórzeń na nogę':'powtórzeń'}</small></div><div><span class="num">${e.s}</span><small>serie</small></div><div><span class="num">${e.p}</span><small>przerwy</small></div></div>
+  <div class="sets" role="group" aria-label="Odhacz serie">${Array.from({length:e.s},(_,k)=>`<button data-a="set" data-v="${k}" aria-pressed="${!!s[k]}">Seria ${k+1}</button>`).join('')}</div>
+  <h3>Mięśnie</h3><div class="mus">${e.m.map(m=>`<span class="m">${m}</span>`).join('')+e.m2.map(m=>`<span>${m}</span>`).join('')}</div>
+  <h3>Jak wykonać</h3><ol>${e.c.map(c=>`<li>${c}</li>`).join('')}</ol></main>
+  <div class="foot">${i?'<button class="alt" data-a="step" data-v="-1">Wstecz</button>':''}<button class="go" data-a="step" data-v="1">${i===x.length-1?'Zakończ trening':'Następne ćwiczenie'}</button></div>`},
+ kalendarz(){const now=thisWk(),today=iso(new Date()),l=log(),keys=Object.keys(l).sort(),first=keys.length?keys[0].slice(0,10):now;let rows='',full=0;
+  for(let d=monday(month);d<add(new Date(month.getFullYear(),month.getMonth()+1,1),0);d=add(d,7)){const k=iso(d),n=count(k),days=[0,1,2].map(w=>l[k+'_'+w]);if(n===3)full++;
+   const fut=k>now,st=fut||k<first&&!n?'–':n+' z 3';
+   rows+=`<button class="wk ${n===3?'full':''} ${k===now?'now':''}" data-a="week" data-v="${k}" ${fut?'disabled':''} aria-expanded="${open===k}" aria-label="Tydzień ${range(k)}, ${fut?'jeszcze przed Tobą':'zrobione '+n+' z 3'}">${[0,1,2,3,4,5,6].map(i=>{const q=add(d,i),s=iso(q);return`<i class="${q.getMonth()!==month.getMonth()?'o':''} ${s===today?'t':''} ${days.includes(s)?'d':''}">${q.getDate()}</i>`}).join('')}<b>${st}</b></button>`;
+   if(open===k)rows+=`<div class="edit">${W.map((w,i)=>`<button data-a="mark" data-v="${k}_${i}" aria-pressed="${!!days[i]}"><span>${w.n}</span><span>${days[i]?'zrobiony':k===now?'do zrobienia':'niezrobiony'}</span></button>`).join('')}</div>`}
+  return`<main><h1>Kalendarz</h1><div class="mon"><button class="back" data-a="mon" data-v="-1" aria-label="Poprzedni miesiąc">${IC.back}</button><h2>${M[month.getMonth()]} ${month.getFullYear()}</h2><button class="back" data-a="mon" data-v="1" aria-label="Następny miesiąc">${IC.next}</button></div><div class="wk hd">${['pn','wt','śr','cz','pt','sb','nd','treningi'].map(x=>`<span>${x}</span>`).join('')}</div>${rows}<p class="soft" style="margin-top:14px">${full?`Pełne tygodnie w tym widoku: ${full}. `:''}Żółty tydzień ma komplet 3 treningów. Dotknij tygodnia, aby zobaczyć lub poprawić treningi.</p></main>`+nav(1)}};
+const showNote=()=>{const n=document.getElementById('note');if(n)n.textContent=note};
+const render=()=>{const r=route(),key=location.hash+(r.v==='cwiczenia'&&run?run.i:''),f=document.activeElement?.dataset||{},sel=f.a&&`[data-a="${f.a}"]`+(f.v!==undefined?`[data-v="${f.v}"]`:'');
+ app.innerHTML=`<div id="note" role="status"></div>`+V[r.v](r);showNote();
+ if(key!==lastView){scrollTo(0,0);t0=performance.now();lastView=key}else if(sel)app.querySelector(sel)?.focus({preventScroll:true})};
+const act={
+ go:v=>go(v==='menu'?'menu':v),
+ start(){const{w}=route();if(!active(w))run={wk:thisWk(),w,i:0,s:{}};saveRun();go('cwiczenia-'+(w+1))},
+ restart(){const{w}=route();run={wk:thisWk(),w,i:0,s:{}};saveRun();go('cwiczenia-'+(w+1))},
+ jump(v){const{w}=route();if(!active(w))run={wk:thisWk(),w,i:0,s:{}};run.i=+v;saveRun();go('cwiczenia-'+(w+1))},
+ step(v){run.i+=+v;if(run.i>=W[run.w].x.length)setDone(thisWk(),run.w,true);saveRun();render()},
+ set(v,b){const s=run.s[run.i]||(run.s[run.i]=[]);s[v]=!s[v];b.setAttribute('aria-pressed',s[v]);saveRun()},
+ play(v,b){playing=!playing;t0=performance.now();b.innerHTML=playing?pause:playI;b.setAttribute('aria-label',(playing?'Zatrzymaj':'Odtwórz')+' animację')},
+ toggle(v){setDone(thisWk(),+v,!isDone(thisWk(),+v));render()},
+ week(v){open=open===v?null:v;render()},
+ mark(v){const[k,w]=v.split('_');setDone(k,+w,!isDone(k,+w));render()},
+ mon(v){month=new Date(month.getFullYear(),month.getMonth()+ +v,1);open=null;render()}};
+app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)act[b.dataset.a](b.dataset.v,b)});
+addEventListener('hashchange',render);
+let seen=iso(new Date());document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(seen!==iso(new Date())){seen=iso(new Date());render()}flush()}});
+
+/* ruch: praca, zatrzymanie, wolny powrót, zatrzymanie */
+const ease=u=>(1-Math.cos(Math.PI*u))/2;
+const phase=ms=>{const s=(ms/1000)%3.8;return s<.4?0:s<1.6?ease((s-.4)/1.2):s<2.1?1:s<3.8?1-ease((s-2.1)/1.7):0};
+const tick=n=>{const g=document.getElementById('anim'),r=route();if(g&&r.w!==undefined&&playing&&!document.hidden){const k=run&&run.i<W[r.w].x.length?W[r.w].x[run.i].a:W[r.w].pic;g.innerHTML=body(k,phase(n-t0))}requestAnimationFrame(tick)};
+
+const start=d=>{if(d&&d.run)run=d.run;render();requestAnimationFrame(tick)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({run}));
+hot?.ready?hot.ready(start):start(hot?.data);
+navigator.storage?.persist?.().catch(()=>{});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script></body></html>
